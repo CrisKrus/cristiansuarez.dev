@@ -112,9 +112,6 @@ Este caso práctico muestra cómo implementar un asistente vertical usando LangC
 
 ### Referencias a artículos relacionados
 
-> Pronto iremos publicando artículos que profundizan en cada uno de estos aspectos:
-> Actualizaremos los enlaces a medida que estén disponibles.
-
 * [Workflows, Agentic y Agents en LangChain4j: el mapa para no perderse][el-mapa-para-no-perderser]
 * [Diseñando un “Workflow Router” determinista delante de tu agente][workflow-router]
 * [Agentic en LangChain4j: toolbox bien diseñado o caos asegurado][agentic-toolbox]
@@ -124,13 +121,15 @@ Este caso práctico muestra cómo implementar un asistente vertical usando LangC
 * [Observabilidad y Evals: cómo detectar a tiempo que tu asistente se desvió][observabilidad-evals]
 * [Patrones de error comunes al pasar de workflow a agente (y cómo evitarlos)][patrones-de-error]
 * [Arquitectura de referencia: front de chat + backend con contexto + LC4j][arquitectura-de-referencia]
+* [Buenas prácticas en el diseño de APIs REST para asistentes conversacionales][buenas-practicas-api-rest]
 
-[el-mapa-para-no-perderser]: https://leanmind.es/es/blog
-[workflow-router]: https://leanmind.es/es/blog
-[agentic-toolbox]: https://leanmind.es/es/blog
-[memoria-conversacional]: https://leanmind.es/es/blog
-[estado-estructurado]: https://leanmind.es/es/blog
-[RAG-en-produccion]: https://leanmind.es/es/blog
-[observabilidad-evals]: https://leanmind.es/es/blog
-[patrones-de-error]: https://leanmind.es/es/blog
-[arquitectura-de-referencia]: https://leanmind.es/es/blog
+[el-mapa-para-no-perderser]: https://leanmind.es/es/blog/workflows-agentic-y-agents-en-langchain4j
+[workflow-router]: https://leanmind.es/es/blog/disenando-un-workflow-router-determinista-delante-de-tu-agente
+[agentic-toolbox]: https://leanmind.es/es/blog/agentic-en-langchain4j-toolbox-bien-disenado-o-caos-asegurado
+[memoria-conversacional]: https://leanmind.es/es/blog/memoria-conversacional-que-si-funciona-ventana-resumenes-y-pinned-facts
+[estado-estructurado]: https://leanmind.es/es/blog/estado-estructurado-y-decisiones-deterministas-no-todo-va-en-el-prompt
+[RAG-en-produccion]: https://leanmind.es/es/blog/rag-en-produccion-retriever-razonamiento-y-por-que-te-importa
+[observabilidad-evals]: https://leanmind.es/es/blog/7-observabilidad-y-evals-como-detectar-a-tiempo-que-tu-asistente-se-desvio
+[patrones-de-error]: https://leanmind.es/es/blog/patrones-error-comunes-workflow-agente
+[arquitectura-de-referencia]: https://leanmind.es/es/blog/arquitectura-de-referencia-front-de-chat-backend-con-contexto-lc4j
+[buenas-practicas-api-rest]: https://leanmind.es/es/blog/buenas-practicas-en-el-diseno-de-apis-rest-para-asistentes-conversacionales
